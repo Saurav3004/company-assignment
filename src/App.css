@@ -1,0 +1,152 @@
+/* ===== App Container ===== */
+.app {
+  min-height: 100vh;
+  padding: 24px;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+/* Title */
+.app h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+/* ===== Layout ===== */
+.layout {
+  display: grid;
+  grid-template-columns: 3fr 1.2fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* ===== Filters ===== */
+.filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.filters input,
+.filters select,
+.filters button {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #c7d2fe;
+  font-size: 14px;
+}
+
+.filters button {
+  background: #6366f1;
+  color: white;
+  border: none;
+}
+
+/* ===== Product Grid ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* ===== Product Card ===== */
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 30px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #475569;
+  margin: 2px 0;
+}
+
+/* Add to Cart Button */
+.card button {
+  margin-top: 12px;
+  padding: 10px;
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.card button:hover {
+  opacity: 0.9;
+}
+
+.card button:disabled {
+  background: #cbd5f5;
+}
+
+/* ===== Cart ===== */
+.cart {
+  position: sticky;
+  top: 24px;
+  background: white;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+}
+
+.cart h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #1e293b;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.cart-item span {
+  font-size: 14px;
+}
+
+.cart-item input {
+  width: 60px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #c7d2fe;
+}
+
+.cart-item button {
+  background: #ef4444;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+/* Total */
+.cart h3 {
+  margin-top: 14px;
+  font-size: 16px;
+  font-weight: 700;
+}
